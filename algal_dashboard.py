@@ -405,7 +405,7 @@ def main():
             st.rerun()
 
         # Include community data
-        include_community = st.checkbox("Include community data (note: data no longer being provided", value=True)
+        include_community = st.checkbox("Include community data (note: data no longer being provided)", value=True)
 
         if "prev_include_community" not in st.session_state:
             st.session_state.prev_include_community = True
