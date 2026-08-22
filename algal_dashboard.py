@@ -370,7 +370,7 @@ def main():
         vmax = st.slider(
             "Colour scale maximum (cells/L)",
             min_value=10_000,
-            max_value=1_000_000,
+            max_value=500_000,
             value=500_000,
             step=10_000,
             help="Adjust the upper limit of the colour scale. All values ≥ this number will appear the same colour (yellow).",
